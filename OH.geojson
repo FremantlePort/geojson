@@ -3,10 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "properties": {
-        "Lease Area": "OHL10",
-        "Drawing No": "1109-181"
-      },
+      "properties": {"Port ID": "OHL10" },
       "geometry": {
         "type": "Polygon",
         "coordinates": [[
@@ -35,10 +32,7 @@
     },
     {
       "type": "Feature",
-      "properties": {
-        "Lease Area": "Storage (Puma/Impala)",
-        "Drawing No": "1630-113-PO-DRW-002"
-      },
+      "properties": {"Port ID": "KBJ18" },
       "geometry": {
         "type": "Polygon",
         "coordinates": [[
