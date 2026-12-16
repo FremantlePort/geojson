@@ -46,10 +46,7 @@
     },
     {
       "type": "Feature",
-      "properties": {
-        "Lease Area": "OH1A(1)",
-        "Drawing No": "1109-150"
-      },
+      "properties": {"Port ID": "OH1A(1)" },
       "geometry": {
         "type": "Polygon",
         "coordinates": [[
@@ -63,10 +60,7 @@
     },
     {
       "type": "Feature",
-      "properties": {
-        "Lease Area": "OH1A(2)",
-        "Drawing No": "1109-150"
-      },
+      "properties": {"Port ID": "OH1A(2)" },
       "geometry": {
         "type": "Polygon",
         "coordinates": [[
