@@ -61,6 +61,20 @@
     },
     {
       "type": "Feature",
+      "properties": {"Port ID": "KBJ16" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [115.7602828, -32.2420452],
+          [115.7602754, -32.2423038],
+          [115.7603241, -32.2423255],
+          [115.7603258, -32.2420599],
+          [115.7602828, -32.2420452]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
       "properties": {"Port ID": "KBJ15" },
       "geometry": {
         "type": "Polygon",
